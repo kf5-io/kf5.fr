@@ -35,13 +35,13 @@ export const SkillsDetailBun = () => (
 );
 
 export const SkillsDetailSwift = () => (
-  <Detail title="Swift" lead="Swift est le langage d’Apple pour les applications iPhone." caption="Ici, les réglages d’image d’AirCam sur Windows." image="/projects/skill-swift.jpg">
+  <Detail title="Swift" lead="Swift est le langage d’Apple pour les applications iPhone." caption="Ici, l’image de l’iPhone reçue dans AirCam sur Windows." image="/projects/skill-swift.jpg">
     C’est ce que j’utilise pour l’application iPhone d’<Link className="link" href="/projects/aircam">AirCam</Link>, qui filme et envoie l’image au PC. Le côté Windows est en JavaScript, avec Electron.
   </Detail>
 );
 
 export const SkillsDetailObs = () => (
-  <Detail title="OBS et Twitch" lead="OBS diffuse le live. Tout ce qui s’affiche par-dessus peut être une page web." caption="Ici, l’éditeur d’overlay de Streamify." image="/projects/skill-obs.jpg">
+  <Detail title="OBS et Twitch" lead="OBS diffuse le live. Tout ce qui s’affiche par-dessus peut être une page web." caption="Ici, un overlay et une alerte de Streamify." image="/projects/skill-obs.jpg">
     Comme je stream, je sais ce qui manque pendant un live. <Link className="link" href="/projects/streamify">Streamify</Link> gère mes alertes, mon chat, mes sondages et mes objectifs, avec un éditeur où l’on déplace les éléments à la souris.
   </Detail>
 );

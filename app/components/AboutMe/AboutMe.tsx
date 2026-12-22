@@ -20,8 +20,8 @@ const AboutMe = () => {
 
         <div className="lg:mr-[-120px] hidden md:block">
           <Picture
-            src="/projects/pdm-accueil.jpg"
-            description="L’accueil de PDM, le site sur lequel je passe le plus de temps"
+            src="/projects/photo-pdm.jpg"
+            description="PDM sur ordinateur et sur téléphone, le site sur lequel je passe le plus de temps"
             width={24}
           />
         </div>
@@ -30,7 +30,7 @@ const AboutMe = () => {
       <div className={containerClass}>
         <div className="lg:ml-[-120px]">
           <Picture
-            src="/projects/streamify-alertes.jpg"
+            src="/projects/photo-streamify.jpg"
             description="Les alertes de Streamify. PixelKnight n’existe pas, mais merci pour le follow"
             width={24}
             rotate={-3}

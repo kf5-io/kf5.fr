@@ -8,8 +8,8 @@ const AirCam = () => {
     <div className="w-full flex flex-col lg:flex-row mt-24 gap-12 px-6 lg:px-0 items-center">
       <div className="lg:ml-[-120px] w-full lg:w-auto flex justify-center">
         <Picture
-          src="/projects/aircam-camera.jpg"
-          description="AirCam avec sa mire de test. En vrai, c’est ta tête à la place."
+          src="/projects/photo-aircam.jpg"
+          description="AirCam, du téléphone au PC. Toute ressemblance avec un super-héros est fortuite."
           invert
           width={30}
           rotate={-3}

@@ -9,7 +9,7 @@ const Map = () => {
 
       <div className="absolute top-60 -left-45 hidden lg:block">
         <Picture
-          src="/projects/pdm-fiche.jpg"
+          src="/projects/photo-los-santos.jpg"
           description="À Los Santos, au moins, il fait beau."
           invert
         />
@@ -20,7 +20,7 @@ const Map = () => {
         <p className="opacity-80 text-md lg:text-lg">
           Je suis à Lille, dans le Nord : la Grand-Place, la braderie en septembre, et la Belgique juste à côté pour les frites.<br />
           <br />
-          Et quand je ne suis pas à Lille, c’est que je suis à Los Santos, en train de régler un truc sur un site GTA RP. Pour me croiser en direct, c’est sur <a className="link" href="https://twitch.tv/imkf5" target="_blank" rel="noopener noreferrer">Twitch</a>.
+          Je travaille de chez moi, sur mes sites et mes outils. Pour me croiser en direct, c’est sur <a className="link" href="https://twitch.tv/imkf5" target="_blank" rel="noopener noreferrer">Twitch</a>.
         </p>
       </div>
     </div>

@@ -7,14 +7,14 @@ import { motion } from "motion/react";
 const Gallery: React.FC = () => {
   return (
     <LightGalleryWrapper className="w-full lg:w-[136%] max-w-[calc(100vw-20px)] my-8 grid grid-cols-2 lg:grid-cols-3 gap-3">
-      <GalleryImage index={0} className="h-full" src="/projects/pdm-mobile.jpg" alt="Fiche véhicule de PDM sur mobile" />
+      <GalleryImage index={0} className="h-full" src="/projects/galerie-pdm-mobile.jpg" alt="Catalogue de PDM sur mobile" />
       <div className="w-full flex flex-col gap-3">
-        <GalleryImage index={1} className="aspect-[4/3]" src="/projects/streamify-editeur.jpg" alt="Éditeur d’overlay de Streamify" />
-        <GalleryImage index={4} className="aspect-[4/3]" src="/projects/pdm-catalogue.jpg" alt="Catalogue de véhicules de PDM" />
+        <GalleryImage index={1} className="aspect-[4/3]" src="/projects/galerie-overlay.jpg" alt="Éditeur d’overlay de Streamify" />
+        <GalleryImage index={4} className="aspect-[4/3]" src="/projects/galerie-pdm.jpg" alt="Page d’accueil de PDM" />
       </div>
       <div className="w-full flex flex-row gap-3 lg:flex-col lg:col-span-1 col-span-full">
-        <GalleryImage index={3} className="aspect-[4/3]" src="/projects/streamify-alertes.jpg" alt="Réglage des alertes de Streamify" />
-        <GalleryImage index={2} className="aspect-[4/3]" src="/projects/aircam-calques.jpg" alt="Calques dans AirCam" />
+        <GalleryImage index={3} className="aspect-[4/3]" src="/projects/galerie-alertes.jpg" alt="Réglage des alertes de Streamify" />
+        <GalleryImage index={2} className="aspect-[4/3]" src="/projects/galerie-aircam.jpg" alt="AirCam sur Windows" />
       </div>
     </LightGalleryWrapper>
   );
