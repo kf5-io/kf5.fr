@@ -16,12 +16,12 @@ const Experience = () => {
     },
     {
       logo: "/icon-twitch.svg",
-      title: "Streamer et LM FlashFA",
+      title: "Streamer",
       company: "Twitch",
       location: "Lille (59)",
       date: "près de 17 000 followers",
       description:
-        "Je stream sous le nom d’imKF5. Je suis LM sur FlashFA, et je fais des lives modération GTA RP sur le serveur. Je développe aussi Streamify, mon propre panel de contrôle, avec ses alertes et ses overlays.",
+        "Je stream sous le nom d’imKF5. Je suis LM sur FlashFA, et je fais des lives modération GTA RP sur le serveur.",
       remote: false,
       link: "https://twitch.tv/imkf5"
     },
