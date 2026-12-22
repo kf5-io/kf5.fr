@@ -23,7 +23,7 @@ export const Button = ({
     primary:
       'text-white bg-blue-500 hover:opacity-90',
     outlined:
-      'bg-transparent text-[#26214D] border border-[#26214D] hover:bg-gray-50/50 hover:bg-gray-200 opacity-60',
+      'bg-transparent text-foreground border border-foreground hover:bg-gray-50/50 hover:bg-gray-200 dark:hover:bg-white/10 opacity-60',
   };
 
   return (

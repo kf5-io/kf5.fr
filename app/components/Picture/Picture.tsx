@@ -26,7 +26,7 @@ const Picture = ({ src, description, width = 18, rotate = 3, invert = false, por
         translateX: x,
         opacity: opacityVal
       }}
-      className={`flex flex-col items-center justify-center gap-3 p-4 shadow-md rounded-2xl bg-white border border-neutral-300`}
+      className={`flex flex-col items-center justify-center gap-3 p-4 shadow-md rounded-2xl bg-card border border-neutral-300`}
     >
       <div className={`relative w-full ${portrait ? "aspect-4/5" : "aspect-4/3"} inset-shadow-sm rounded-sm overflow-hidden`}>
         <Image fill src={src} alt={""} className="object-cover" />

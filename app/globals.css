@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+@custom-variant dark (&:where([data-theme="dark"] *));
 
 @font-face {
   font-family: "VL-Sentient";
@@ -12,13 +13,34 @@
   --background: #E1E7F0;
   --foreground: #26214D;
   --primary: #0054DB;
+  --link: #0054DB;
+  --sheet: #F9FBFF;
+  --card: #fff;
   --plyr-color-main: var(--primary);
   --bezier-jiggle: cubic-bezier(0.55, -0.03, 0.15, 1.41);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #0D0B1C;
+  --foreground: #E6E8F5;
+  --link: #8AB6FF;
+  --sheet: #161329;
+  --card: #1F1B38;
+  --color-neutral-300: #353052;
+  --color-neutral-400: #544D7C;
+}
+
+/* Logos d'une seule couleur, trop sombres sur fond sombre */
+[data-theme="dark"] :is(img[src$="/comp-bun.svg"], img[src$="/comp-mariadb.svg"], img[src$="/comp-next.svg"], img[src$="/comp-obs.svg"]) {
+  filter: brightness(0) invert(1);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-sheet: var(--sheet);
+  --color-card: var(--card);
   --font-sans: var(--font-sans);
   --primary: var(--primary);
 }
@@ -47,18 +69,18 @@ body {
 
   .vl-light {
     background: rgba(0, 84, 219, 0.16);
-    color: var(--primary);
+    color: var(--link);
   }
 
   .link {
-    color: var(--primary) !important;
+    color: var(--link) !important;
     font-weight: 600 !important;
     text-decoration: none;
     text-underline-offset: 3px;
   }
 
   .link-hidden:hover {
-    color: var(--primary) !important;
+    color: var(--link) !important;
     text-underline-offset: 3px;
     text-decoration: underline;
   }
@@ -81,6 +103,10 @@ body {
   left: 0;
   width: 100vw;
   height: 50%;
+}
+
+[data-theme="dark"] .gradient-bg {
+  background: linear-gradient(180deg, #1C2C5C 0%, #14173A 51.92%, var(--background) 100%);
 }
 
 html.lenis,

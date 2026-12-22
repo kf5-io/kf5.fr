@@ -15,13 +15,23 @@ export const metadata: Metadata = {
   description: "KF5, designer d'interfaces et développeur à Lille. Sites et outils pour les streamers et pour FlashFA, un serveur GTA RP.",
 };
 
+// Avant le premier affichage, pour éviter un flash blanc : choix enregistré, sinon réglage de l'appareil.
+const themeScript = `(() => {
+  let theme;
+  try { theme = localStorage.getItem("theme"); } catch {}
+  document.documentElement.dataset.theme = theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+})()`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr">
+    <html lang="fr" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className={font.className + ' antialiased text-foreground bg-background overflow-x-hidden'}>
         <div className="gradient-bg"></div>
 

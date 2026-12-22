@@ -61,7 +61,7 @@ const Skills = () => {
             transition={{ delay: 0.1 + index * 0.1, duration: 0.7, type: 'spring' }}
           >
             <div
-              className={clsx("h-full flex p-4 flex-row lg:flex-col items-center justify-start lg:justify-center bg-white border shadow-md rounded-xl gap-4 lg:gap-0 hover:shadow-lg hover:-translate-y-1  transition-all duration-150 cursor-pointer active:scale-95 border-neutral-300",
+              className={clsx("h-full flex p-4 flex-row lg:flex-col items-center justify-start lg:justify-center bg-card border shadow-md rounded-xl gap-4 lg:gap-0 hover:shadow-lg hover:-translate-y-1  transition-all duration-150 cursor-pointer active:scale-95 border-neutral-300",
                 selectedSkill === skill.slug ? "lg:border-neutral-400 lg:-translate-y-1" : "lg:hover:border-neutral-400"
               )}
               onClick={() => {
@@ -91,7 +91,7 @@ const Skills = () => {
               initial={{ opacity: 0, y: 30, scale: 0.95 }}
               animate={{ opacity: 1, y: 0, scale: 1, transition: { delay: 0.1, duration: 0.5, type: 'spring' } }}
               exit={{ opacity: 0, y: -30, scale: 0.95, transition: { duration: 0.15, ease: 'easeIn' } }}
-              className="h-112 w-full relative bg-white rounded-xl border border-neutral-300 shadow-md"
+              className="h-112 w-full relative bg-card rounded-xl border border-neutral-300 shadow-md"
             >
               <AnimatePresence>
                 <motion.div
