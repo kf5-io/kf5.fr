@@ -9,8 +9,8 @@ const Map = () => {
 
       <div className="absolute top-60 -left-45 hidden lg:block">
         <Picture
-          src="/projects/photo-los-santos.jpg"
-          description="À Los Santos, au moins, il fait beau."
+          src="/projects/photo-lille.jpg"
+          description="Lille au coucher du soleil. Si, si, ça arrive."
           invert
         />
       </div>
