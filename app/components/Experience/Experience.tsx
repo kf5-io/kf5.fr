@@ -5,23 +5,23 @@ const Experience = () => {
   const experiences = [
     {
       logo: "/icon-pdm.png",
-      title: "Designer et développeur",
+      title: "Patron RP, designer et développeur",
       company: "Premium Deluxe Motorsport",
       location: "FlashFA (GTA RP)",
-      date: "avril 2026 à aujourd’hui",
+      date: "22 décembre 2023 à aujourd’hui",
       description:
-        "Conception et développement du site de la concession : catalogue, location, occasions, loterie, et tout l’espace de gestion des employés avec les contrats. Je m’occupe aussi du serveur, des sauvegardes et des mises à jour.",
+        <>Je gère la concession en tant que patron RP. J’ai créé son site avec <a className="link" href="https://github.com/Maniak14" target="_blank" rel="noopener noreferrer">Maniak14</a> : catalogue, location, occasions, loterie, et tout l’espace de gestion des employés avec les contrats.</>,
       remote: true,
       link: "https://pdm.kf5.fr"
     },
     {
       logo: "/icon-twitch.svg",
-      title: "Streamer",
+      title: "Streamer et LM FlashFA",
       company: "Twitch",
       location: "Lille (59)",
       date: "près de 17 000 followers",
       description:
-        "Je stream sous le nom d’imKF5. Je développe aussi Streamify, mon propre panel de contrôle, avec ses alertes et ses overlays.",
+        "Je stream sous le nom d’imKF5. Je suis LM sur FlashFA, et je fais des lives modération GTA RP sur le serveur. Je développe aussi Streamify, mon propre panel de contrôle, avec ses alertes et ses overlays.",
       remote: false,
       link: "https://twitch.tv/imkf5"
     },

@@ -20,7 +20,7 @@ const ExperienceItem = ({
   company?: string;
   location?: string;
   date?: string;
-  description?: string;
+  description?: React.ReactNode;
   remote?: boolean;
   delay?: number;
   link?: string;
