@@ -7,11 +7,12 @@ const Map = () => {
     <div className="flex flex-col w-full -mt-12 relative overflow-hidden md:overflow-visible">
       <Nord />
 
-      <div className="absolute top-60 -left-45 hidden lg:block">
+      <div className="absolute top-32 -left-45 hidden lg:block">
         <Picture
-          src="/projects/photo-lille.jpg"
+          src="/projects/photo-grand-place.jpg"
           description="Lille au coucher du soleil. Si, si, ça arrive."
           invert
+          portrait
         />
       </div>
 
