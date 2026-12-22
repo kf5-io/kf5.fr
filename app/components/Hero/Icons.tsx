@@ -2,7 +2,7 @@
 import React, { useMemo } from "react";
 import { motion } from "motion/react";
 
-const PapiconsHomeG = (props: any) => {
+const PapiconsHomeG = (props: React.ComponentProps<typeof motion.g>) => {
   const [delay] = React.useState(() => Math.random())
   const [randomX] = React.useState(() => (Math.random() - 0.5) * 30)
   const [randomY] = React.useState(() => (Math.random() - 0.5) * 30)
