@@ -42,7 +42,7 @@ export default function Hero() {
         animate={finalAnimation}
         transition={{ ...transition, delay: 0.2 }}
       >
-        Je dessine des interfaces et je les code en React et TypeScript. Je fais surtout des outils pour les streamers et des sites pour des serveurs <strong className="font-semibold text-(--primary)">GTA RP</strong>, depuis Lille. À côté, je stream sur <a className="link" href="https://twitch.tv/imkf5" target="_blank" rel="noopener noreferrer">Twitch</a>.
+        Je dessine des interfaces et je les code en React et TypeScript. Je fais surtout des outils pour les streamers et des sites pour <strong className="font-semibold text-(--primary)">FlashFA</strong>, un serveur GTA RP, depuis Lille. À côté, je stream sur <a className="link" href="https://twitch.tv/imkf5" target="_blank" rel="noopener noreferrer">Twitch</a>.
       </motion.p>
 
       <motion.div

@@ -7,7 +7,7 @@ const Experience = () => {
       logo: "/icon-pdm.png",
       title: "Designer et développeur",
       company: "Premium Deluxe Motorsport",
-      location: "Flash Fa (GTA RP)",
+      location: "FlashFA (GTA RP)",
       date: "avril 2026 à aujourd’hui",
       description:
         "Conception et développement du site de la concession : catalogue, location, occasions, loterie, et tout l’espace de gestion des employés avec les contrats. Je m’occupe aussi du serveur, des sauvegardes et des mises à jour.",

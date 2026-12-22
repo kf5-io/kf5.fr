@@ -21,7 +21,7 @@ const Projects = () => {
           icon="/icon-pdm.png"
           banner="/projects/pdm-accueil.jpg"
           name="Premium Deluxe Motorsport"
-          title="La concession de Flash Fa, du catalogue aux contrats"
+          title="La concession de FlashFA, du catalogue aux contrats"
           type="GTA RP"
           info="Design et développement Next.js"
           href="/projects/pdm"

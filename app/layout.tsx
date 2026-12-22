@@ -12,7 +12,7 @@ const font = IBM_Plex_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://kf5.fr"),
   title: "KF5 - Portfolio",
-  description: "KF5, designer d'interfaces et développeur à Lille. Sites et outils pour streamers et serveurs GTA RP.",
+  description: "KF5, designer d'interfaces et développeur à Lille. Sites et outils pour les streamers et pour FlashFA, un serveur GTA RP.",
 };
 
 export default function RootLayout({

@@ -41,7 +41,7 @@ const AboutMe = () => {
         <div className={textContainerClass}>
           <h2 className="text-3xl lg:text-4xl font-semibold tracking-tight"><Highlight>Mes projets</Highlight> et travaux</h2>
           <p className="opacity-80 text-md lg:text-lg">
-            Je travaille surtout pour des serveurs GTA RP et des streamers : site de concession, gestion de contrats, panel de webhooks, overlays de stream. Ce sont des outils utilisés tous les jours, donc ils doivent être clairs et rapides.
+            Je travaille surtout pour FlashFA et des streamers : site de concession, gestion de contrats, panel de webhooks, overlays de stream. Ce sont des outils utilisés tous les jours, donc ils doivent être clairs et rapides.
             <br />
             <br />
             Côté technique, je jongle entre React, TypeScript, Bun et MariaDB. Et quand il me manque un outil, comme une webcam correcte sur mon PC, je le fabrique.
