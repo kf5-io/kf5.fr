@@ -1,0 +1,42 @@
+{
+  "react": {
+    "label": "React",
+    "icon": "/comp-react.svg",
+    "url": "https://react.dev/"
+  },
+  "ts": {
+    "label": "TypeScript",
+    "icon": "/comp-ts.svg",
+    "url": "https://www.typescriptlang.org/"
+  },
+  "next": {
+    "label": "Next.js",
+    "icon": "/comp-next.svg",
+    "url": "https://nextjs.org/"
+  },
+  "bun": {
+    "label": "Bun",
+    "icon": "/comp-bun.svg",
+    "url": "https://bun.sh/"
+  },
+  "mariadb": {
+    "label": "MariaDB",
+    "icon": "/comp-mariadb.svg",
+    "url": "https://mariadb.org/"
+  },
+  "electron": {
+    "label": "Electron",
+    "icon": "/comp-electron.svg",
+    "url": "https://www.electronjs.org/"
+  },
+  "swift": {
+    "label": "Swift",
+    "icon": "/comp-swift.svg",
+    "url": "https://www.swift.org/"
+  },
+  "figma": {
+    "label": "Figma",
+    "icon": "/comp-figma.svg",
+    "url": "https://www.figma.com/"
+  }
+}
