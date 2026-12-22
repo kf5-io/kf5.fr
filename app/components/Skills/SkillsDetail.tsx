@@ -35,7 +35,7 @@ export const SkillsDetailBun = () => (
 );
 
 export const SkillsDetailSwift = () => (
-  <Detail title="Swift" lead="Swift est le langage d’Apple pour les applications iPhone." caption="Ici, l’image de l’iPhone reçue dans AirCam sur Windows." image="/projects/skill-swift.jpg">
+  <Detail title="Swift" lead="Swift est le langage d’Apple pour les applications iPhone." caption="Ici, l’application AirCam sur iPhone." image="/projects/skill-swift.jpg">
     C’est ce que j’utilise pour l’application iPhone d’<Link className="link" href="/projects/aircam">AirCam</Link>, qui filme et envoie l’image au PC. Le côté Windows est en JavaScript, avec Electron.
   </Detail>
 );
