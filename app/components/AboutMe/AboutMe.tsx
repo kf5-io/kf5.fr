@@ -12,7 +12,7 @@ const AboutMe = () => {
         <div className={textContainerClass}>
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight"><Highlight>À propos</Highlight> de moi</h2>
           <p className="opacity-80 text-md lg:text-lg">
-            On me connaît sous le nom de KF5. Tout a commencé avec un premier PC, GTA V et l’envie de comprendre comment marchaient les serveurs RP.<br />
+            On me connaît sous le nom de KF5. Tout a commencé avec un premier PC et l’envie de comprendre comment tout ça marchait.<br />
             <br />
             Depuis, je passe mon temps entre Figma, VS Code et OBS. Je dessine une interface, je la code, je la mets en ligne sur mon serveur, et je la corrige quand quelqu’un trouve le bug avant moi.
           </p>
