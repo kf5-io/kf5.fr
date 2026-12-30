@@ -16,10 +16,13 @@ export default function Footer({ backgroundColor = "var(--background)" }: Footer
       <p className="text-white text-4xl lg:text-5xl font-light tracking-tight">Besoin d’échanger autour d’un café ou d’un <span className="text-[#A3C7FF] font-medium">Domino’s</span> ?</p>
 
       <div className="flex flex-col lg:grid lg:grid-cols-2 gap-4 max-w-160">
+        {/* Sinon Cloudflare masque l'adresse mail derrière un lien /cdn-cgi/ qui répond 404 à Google. */}
+        <span hidden dangerouslySetInnerHTML={{ __html: "<!--email_off-->" }} />
         <a href="mailto:contact.kf5pro@gmail.com" className="flex gap-3 items-center hover:text-[#A3C7FF]">
           <MailIcon />
           <p className="font-medium">contact.kf5pro@gmail.com</p>
         </a>
+        <span hidden dangerouslySetInnerHTML={{ __html: "<!--/email_off-->" }} />
 
         <a href="https://twitch.tv/imkf5" target="_blank" rel="noopener noreferrer" className="flex gap-3 items-center hover:text-[#A3C7FF]">
           <TwitchIcon className="w-6 h-6 m-1 text-[#A3C7FF]" />
