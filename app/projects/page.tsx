@@ -6,7 +6,8 @@ import Link from "next/link";
 import GridIcon from "../components/Icons/Grid";
 
 export const metadata: Metadata = {
-  title: 'KF5 - Mes projets',
+  title: 'Projets de KF5 : sites GTA RP et outils pour streamers',
+  description: 'Les sites et outils dessinés et codés par KF5 : Streamify pour Twitch, KF Webhooks pour FiveM, Premium Deluxe Motorsport et AirCam.',
 }
 
 export default function Home() {

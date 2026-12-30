@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: Props) {
     return {
       title: `${project.frontmatter.project} - KF5`,
       description: project.frontmatter.description,
+      openGraph: { type: "article", siteName: "KF5", locale: "fr_FR", url: "./", images: project.frontmatter.image },
     };
   } catch {
     return {
@@ -89,6 +90,8 @@ export default async function ProjectPage({ params }: Props) {
             })}
           </div>
         )}
+
+        <h1 className="mt-8 px-6 text-center text-3xl md:text-4xl tracking-tight font-semibold">{title}</h1>
 
         <div className="prose prose-lg prose-blue dark:prose-invert max-w-none p-6 lg:p-12">
           <MDXRemote source={project.content} components={{ img: MdxLightboxImage, MdxLightboxImage, LightGalleryWrapper }} />
